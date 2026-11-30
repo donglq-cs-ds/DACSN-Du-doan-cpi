@@ -5,8 +5,12 @@ from .base import Forecaster
 
 
 class SeasonalNaiveForecaster(Forecaster):
+    def __init__(self, period: int = 12):
+        self.period = period
+
     def fit(self, y: np.ndarray) -> "SeasonalNaiveForecaster":
-        raise NotImplementedError
+        self.cycle_ = self._check(y, self.period)[-self.period:]
+        return self
 
     def predict(self, h: int) -> np.ndarray:
-        raise NotImplementedError
+        return np.resize(self.cycle_, h)  # lặp tuần hoàn chu kỳ cuối

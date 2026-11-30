@@ -6,7 +6,8 @@ from .base import Forecaster
 
 class NaiveForecaster(Forecaster):
     def fit(self, y: np.ndarray) -> "NaiveForecaster":
-        raise NotImplementedError
+        self.last_ = self._check(y)[-1]
+        return self
 
     def predict(self, h: int) -> np.ndarray:
-        raise NotImplementedError
+        return np.full(h, self.last_)

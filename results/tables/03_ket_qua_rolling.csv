@@ -1,0 +1,25 @@
+tap,model,horizon,mae,mape,n
+valid,Naive,1,0.4294,0.4282,36
+valid,Naive,3,0.4879,0.4867,34
+valid,Naive,6,0.4513,0.4497,31
+valid,Seasonal Naive,1,0.4783,0.4766,36
+valid,Seasonal Naive,3,0.4224,0.4213,34
+valid,Seasonal Naive,6,0.3942,0.393,31
+valid,Moving Average,1,0.3171,0.3159,36
+valid,Moving Average,3,0.2929,0.2921,34
+valid,Moving Average,6,0.2905,0.2896,31
+valid,Trend OLS,1,0.322,0.3207,36
+valid,Trend OLS,3,0.2918,0.291,34
+valid,Trend OLS,6,0.2908,0.2899,31
+test,Naive,1,0.3594,0.3581,34
+test,Naive,3,0.4425,0.4411,32
+test,Naive,6,0.401,0.3993,29
+test,Seasonal Naive,1,0.3615,0.3598,34
+test,Seasonal Naive,3,0.3591,0.3575,32
+test,Seasonal Naive,6,0.3807,0.379,29
+test,Moving Average,1,0.2761,0.2747,34
+test,Moving Average,3,0.2593,0.2582,32
+test,Moving Average,6,0.2633,0.262,29
+test,Trend OLS,1,0.282,0.2807,34
+test,Trend OLS,3,0.2663,0.2652,32
+test,Trend OLS,6,0.2622,0.2609,29
